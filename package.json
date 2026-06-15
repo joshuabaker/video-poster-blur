@@ -13,7 +13,7 @@
     "cli/"
   ],
   "dependencies": {
-    "sharp": "^0.34.5"
+    "sharp": "^0.35.1"
   },
   "engines": {
     "node": ">=18.3.0"
